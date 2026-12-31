@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  A frosted-glass disc with a download arrow dropping onto a lime tray. Everything sits
+  inside the 66dp safe zone (the disc is 50dp across), so no launcher mask clips it.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Glass disc and its rim -->
+    <path
+        android:fillColor="#38FFFFFF"
+        android:pathData="M29,54a25,25 0,1 0,50 0a25,25 0,1 0,-50 0z" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#80FFFFFF"
+        android:strokeWidth="1.5"
+        android:pathData="M29,54a25,25 0,1 0,50 0a25,25 0,1 0,-50 0z" />
+    <!-- Arrow -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M54,39V62M43,52L54,63L65,52" />
+    <!-- Tray -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFD9FF7A"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:pathData="M44,71H64" />
+</vector>

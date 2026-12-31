@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Compose paints the whole UI, so the platform theme only has to be chrome-free and
+      have the right window colour. The light and dark ones are named so an activity can
+      pick one itself on Android 8–11, where the app cannot tell the system it wants a
+      different mode from the phone's (see ThemePrefs).
+    -->
+    <!--
+      No starting window on Android 8–11. Android draws it before any of the app's code
+      runs, from the phone's light or dark setting, so with the app set the other way it
+      flashed the wrong colour before the app's own window appeared. Without it the
+      launcher waits a moment and the first thing shown is already in the app's theme.
+      Android 12+ is told the app's choice and draws the right colour itself, so
+      values-v31/themes.xml keeps its starting window.
+    -->
+    <style name="Theme.SnapGrab.Day" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background_light</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+
+    <style name="Theme.SnapGrab.Night" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/window_background_dark</item>
+        <item name="android:windowDisablePreview">true</item>
+    </style>
+
+    <!-- Follows the phone; values-night/themes.xml has the dark one. -->
+    <style name="Theme.SnapGrab" parent="Theme.SnapGrab.Day" />
+
+    <!-- Video looks best on black, with no system chrome competing with it. -->
+    <style name="Theme.SnapGrab.Player" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+
+    <!-- The share sheet floats over whatever app the user came from. -->
+    <style name="Theme.SnapGrab.Share" parent="@android:style/Theme.Translucent.NoTitleBar">
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:backgroundDimEnabled">true</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Android 12+: the same light and dark themes as values/themes.xml, but keeping the
+      starting window. Here the system knows the app's own light or dark choice
+      (UiModeManager.setApplicationNightMode, see ThemePrefs), so it draws that window in
+      the right colour and there is nothing to hide.
+    -->
+    <style name="Theme.SnapGrab.Day" parent="@android:style/Theme.DeviceDefault.Light.NoActionBar">
+        <item name="android:windowBackground">@color/window_background_light</item>
+    </style>
+
+    <style name="Theme.SnapGrab.Night" parent="@android:style/Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/window_background_dark</item>
+    </style>
+</resources>

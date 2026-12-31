@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- আগে সেভ করা ভিডিও থেকে "MP3 বানান"। strings.xml-এর পাশে আলাদা ফাইলে রাখা। -->
+<resources>
+    <string name="downloads_more_options">আরও অপশন</string>
+    <string name="action_make_mp3">MP3 বানান</string>
+    <string name="mp3_started">MP3 বানানো শুরু হয়েছে। Music/AHGrab-এ সেভ হবে।</string>
+    <string name="mp3_started_folder">MP3 বানানো শুরু হয়েছে। সেটিংস-এ বেছে নেওয়া ফোল্ডারে সেভ হবে।</string>
+    <string name="status_making_mp3">MP3 বানানো হচ্ছে…</string>
+    <string name="status_making_mp3_percent">MP3 বানানো হচ্ছে… %1$d%%</string>
+
+    <string name="mp3_duplicate_title">MP3 আগেই বানানো</string>
+    <string name="mp3_duplicate_message_when">আপনি এটার MP3 %1$s সেভ করেছেন। আরেকটা বানাবেন?</string>
+    <string name="mp3_duplicate_message">আপনি এটার MP3 আগেই সেভ করেছেন। আরেকটা বানাবেন?</string>
+    <string name="mp3_make_again">আবার বানান</string>
+
+    <string name="error_mp3_source_missing">ভিডিও ফাইলটা সরানো বা মুছে ফেলা হয়েছে, তাই এটা থেকে MP3 বানানো যাবে না। আগে ভিডিওটা আবার ডাউনলোড করুন।</string>
+    <string name="error_mp3_no_audio">এই ভিডিওতে কোনো শব্দ নেই, তাই MP3 বানানোর মতো কিছু নেই।</string>
+    <string name="error_mp3_no_space">MP3 বানানোর মতো জায়গা ফোনে নেই। কিছু জায়গা খালি করে \"আবার চেষ্টা\" চাপুন।</string>
+    <string name="error_mp3_save">MP3-টা Music ফোল্ডারে সেভ করা যায়নি। কিছু জায়গা খালি করে \"আবার চেষ্টা\" চাপুন।</string>
+    <string name="error_mp3_folder_and_default">MP3-টা %1$s-এ সেভ করা যায়নি (%2$s), Music ফোল্ডারেও না। কিছু জায়গা খালি করে \"আবার চেষ্টা\" চাপুন।</string>
+    <string name="error_mp3_failed">এই ভিডিও থেকে MP3 বানানো যায়নি।</string>
+    <string name="error_mp3_failed_detail">এই ভিডিও থেকে MP3 বানানো যায়নি: %1$s</string>
+</resources>

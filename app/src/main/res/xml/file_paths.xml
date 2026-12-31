@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- Downloaded APKs waiting to be installed. -->
+    <cache-path
+        name="updates"
+        path="updates/" />
+
+    <!--
+      Android 8-9 only: finished downloads exported straight into the public folders.
+      Used as a content:// fallback when the media scanner does not return a uri.
+    -->
+    <external-path
+        name="movies"
+        path="Movies/SnapGrab/" />
+    <external-path
+        name="music"
+        path="Music/SnapGrab/" />
+</paths>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <!-- URLs, replay headers, and browser session cookies are private app data. -->
+    <exclude domain="root" path="." />
+</full-backup-content>

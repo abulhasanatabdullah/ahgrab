@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  "Dusk, sea blue": a sky that runs from blue to turquoise, with a few small stars.
+  The stars stay well inside the 72dp area every launcher mask shows. No crescent, on
+  purpose: a crescent with a star reads as Pakistan's flag to users in Bangladesh.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="54"
+                android:startY="0"
+                android:endX="54"
+                android:endY="108">
+                <item android:offset="0" android:color="#FF4F7BFF" />
+                <item android:offset="0.55" android:color="#FF3FA8FF" />
+                <item android:offset="1" android:color="#FF39D5D0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M78,26a2,2 0,1 0,4 0a2,2 0,1 0,-4 0z" />
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M25.4,31a1.6,1.6 0,1 0,3.2 0a1.6,1.6 0,1 0,-3.2 0z" />
+    <path
+        android:fillColor="#BFFFFFFF"
+        android:pathData="M36.7,21a1.3,1.3 0,1 0,2.6 0a1.3,1.3 0,1 0,-2.6 0z" />
+    <path
+        android:fillColor="#A6FFFFFF"
+        android:pathData="M82.8,48a1.2,1.2 0,1 0,2.4 0a1.2,1.2 0,1 0,-2.4 0z" />
+</vector>

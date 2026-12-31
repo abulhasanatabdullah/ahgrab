@@ -1,0 +1,10 @@
+{
+  "id": "10153231379946729",
+  "title": "How to Share With Just Friends",
+  "extractor_key": "Facebook",
+  "duration": 74.304,
+  "formats": [
+    {"format_id": "sd", "ext": "mp4", "protocol": "https"},
+    {"format_id": "hd", "ext": "mp4", "protocol": "https"}
+  ]
+}

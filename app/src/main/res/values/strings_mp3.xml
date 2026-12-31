@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Make MP3" from a video already saved. Kept in a file of its own, next to strings.xml. -->
+<resources>
+    <string name="downloads_more_options">More options</string>
+    <string name="action_make_mp3">Make MP3</string>
+    <string name="mp3_started">Making an MP3. It will be saved in Music/AHGrab.</string>
+    <string name="mp3_started_folder">Making an MP3. It will be saved in the folder chosen in Settings.</string>
+    <string name="status_making_mp3">Making MP3…</string>
+    <string name="status_making_mp3_percent">Making MP3… %1$d%%</string>
+
+    <string name="mp3_duplicate_title">MP3 already made</string>
+    <string name="mp3_duplicate_message_when">You saved this as an MP3 %1$s. Make another one?</string>
+    <string name="mp3_duplicate_message">You have already saved this as an MP3. Make another one?</string>
+    <string name="mp3_make_again">Make again</string>
+
+    <string name="error_mp3_source_missing">The video file was moved or deleted, so no MP3 can be made from it. Download the video again first.</string>
+    <string name="error_mp3_no_audio">This video has no sound, so there is nothing to make an MP3 from.</string>
+    <string name="error_mp3_no_space">Not enough storage left to make the MP3. Free up some space, then tap Retry.</string>
+    <string name="error_mp3_save">Could not save the MP3 to Music. Free up some space, then tap Retry.</string>
+    <!-- %1$s: the folder the user picked, %2$s: one of the folder_reason_* texts. -->
+    <string name="error_mp3_folder_and_default">Could not save the MP3 to %1$s (%2$s), nor to Music. Free up some space, then tap Retry.</string>
+    <string name="error_mp3_failed">Could not make an MP3 from this video.</string>
+    <string name="error_mp3_failed_detail">Could not make an MP3 from this video: %1$s</string>
+</resources>

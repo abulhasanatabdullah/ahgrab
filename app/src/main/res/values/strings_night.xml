@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Night-pack downloads (README, "Night-pack downloads"). Kept apart from strings.xml. -->
+<resources>
+    <string name="channel_night">Night downloads</string>
+
+    <!-- Picker -->
+    <string name="night_when_label">When</string>
+    <string name="night_when_now">Now</string>
+    <string name="night_when_night">Night pack · %1$s</string>
+    <string name="night_when_hint_end">Waits for the night pack: starts at %1$s by itself, even with the app closed, and pauses at %2$s.</string>
+    <string name="night_when_hint_no_end">Waits for the night pack: starts at %1$s by itself, even with the app closed.</string>
+    <string name="night_when_hint_now_end">The night pack is on now, so it starts at once and pauses at %1$s.</string>
+    <string name="night_when_hint_now_no_end">The night pack is on now, so it starts at once.</string>
+
+    <!-- The exact-alarm permission -->
+    <string name="night_exact_title">Start on time while the phone sleeps?</string>
+    <string name="night_exact_text">To start at %1$s by itself, with the app closed and the screen off, AHGrab needs Android\'s \"Alarms &amp; reminders\" permission. Without it the night downloads still wait for the night, but Android may start them late, and you may have to tap a notification to start them.</string>
+    <string name="night_exact_allow">Allow</string>
+    <string name="night_exact_later">Not now</string>
+
+    <!-- Downloads list -->
+    <string name="night_starts_at">Starts at %1$s · night pack</string>
+    <string name="action_start_now">Start now</string>
+    <string name="status_waiting_night">Waiting for the night pack</string>
+
+    <!-- Settings -->
+    <string name="night_section">Night pack</string>
+    <string name="night_start">Start time</string>
+    <string name="night_start_detail">Downloads you pick for the night pack start by themselves at this time, even with the app closed and the screen off.</string>
+    <string name="night_end">Stop at an end time</string>
+    <string name="night_end_detail">Night downloads still running then pause, keeping what they have, and carry on the next night.</string>
+    <string name="night_end_time">End time</string>
+    <string name="night_wifi_note">Night downloads use mobile data even when Wi-Fi only is on: the night pack is mobile data.</string>
+    <string name="night_exact_off">Alarms &amp; reminders is off</string>
+    <string name="night_exact_off_detail">The start can be late, and may need a tap on a notification. Tap to allow it.</string>
+    <string name="night_battery">Battery optimisation is on</string>
+    <string name="night_battery_detail">On some phones (Realme, Xiaomi, Oppo, Vivo and others) this stops downloads in the background. Tap to let AHGrab run.</string>
+
+    <!-- Notifications -->
+    <string name="night_notify_started_title">Night downloads started</string>
+    <plurals name="night_notify_started_text">
+        <item quantity="one">%1$d download is running on the night pack.</item>
+        <item quantity="other">%1$d downloads are running on the night pack.</item>
+    </plurals>
+    <string name="night_notify_finished_title">Night downloads</string>
+    <plurals name="night_notify_saved">
+        <item quantity="one">%1$d saved</item>
+        <item quantity="other">%1$d saved</item>
+    </plurals>
+    <plurals name="night_notify_failed">
+        <item quantity="one">%1$d failed</item>
+        <item quantity="other">%1$d failed</item>
+    </plurals>
+    <plurals name="night_notify_waiting">
+        <item quantity="one">%1$d carries on at %2$s</item>
+        <item quantity="other">%1$d carry on at %2$s</item>
+    </plurals>
+    <string name="night_notify_separator" translatable="false">" · "</string>
+    <string name="night_notify_ready_title">Night downloads are waiting</string>
+    <string name="night_notify_ready_text">Android did not let them start by themselves. Tap to start them now.</string>
+    <string name="night_start_blocked">Did not start at %1$s · tap Start now</string>
+    <string name="night_notify_limited_title">Night downloads stopped for now</string>
+    <string name="night_notify_limited_text">Android\'s daily allowance for background downloads is used up. Open AHGrab to start them again; otherwise they carry on next night.</string>
+</resources>

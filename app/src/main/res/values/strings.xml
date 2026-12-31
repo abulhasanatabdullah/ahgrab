@@ -1,0 +1,401 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Every string here also needs a Bengali version in values-bn/strings.xml: lint's
+      MissingTranslation check fails CI otherwise. Mark brand names and example values
+      translatable="false" instead of copying them across.
+    -->
+    <string name="app_name" translatable="false">AHGrab</string>
+    <string name="share_label">Download with AHGrab</string>
+
+    <string name="channel_progress">Downloads in progress</string>
+    <string name="channel_done">Completed downloads</string>
+    <string name="channel_update">App updates</string>
+
+    <string name="app_section">App</string>
+    <string name="app_version">AHGrab %1$s (build %2$d)</string>
+    <string name="update_check">Check for updates</string>
+    <string name="update_checking">Checking…</string>
+    <string name="update_none">You are on the latest version</string>
+    <string name="update_check_failed">Could not reach the update server</string>
+    <string name="update_download_failed">Download failed</string>
+    <string name="update_available_title">AHGrab %1$s is available</string>
+    <string name="update_no_notes">No release notes.</string>
+    <string name="update_install">Download and install</string>
+    <string name="update_later">Later</string>
+    <string name="update_downloading">Downloading update… %1$d%%</string>
+    <string name="update_permission_title">Allow installing apps</string>
+    <string name="update_permission_text">Android needs your permission for AHGrab to install its own updates. Turn on \"Allow from this source\", then try again.</string>
+    <string name="update_open_settings">Open settings</string>
+    <!-- Where people see a newer version: the quality sheet, Home and the notice. No version number; Settings has that. -->
+    <string name="update_prompt_title">A new version of AHGrab is here</string>
+    <string name="update_prompt_text">Update to get all the new features</string>
+    <string name="update_prompt_short">A new version is here</string>
+    <string name="update_prompt_action">Update</string>
+    <string name="update_prompt_action_short">Update</string>
+
+    <string name="home_hint">Paste a link, or share a video to AHGrab from YouTube, Facebook, Instagram, TikTok or X.</string>
+    <string name="home_paste_label">Paste a video link</string>
+    <string name="home_fetch">Fetch qualities</string>
+    <string name="home_update_engine">Update now</string>
+
+    <string name="engine_section">Download engine</string>
+    <string name="engine_status">yt-dlp %1$s · checked %2$s</string>
+    <string name="engine_bundled">yt-dlp %1$s · the version bundled with the app</string>
+    <string name="engine_auto_note">Checks for a new yt-dlp once a day, and installs it only when it carries yt-dlp\'s own signature.</string>
+
+    <string name="action_cancel">Cancel</string>
+    <string name="action_close">Close</string>
+    <string name="action_open">Open</string>
+    <string name="action_retry">Retry</string>
+    <string name="action_remove">Remove</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+
+    <string name="tab_home">Home</string>
+    <string name="tab_browse">Browse</string>
+    <string name="tab_downloads">Downloads</string>
+
+    <string name="browser_address_hint">Search or enter a link</string>
+    <string name="browser_shortcuts_hint">Open a site, play a video, then tap the Download button that appears.</string>
+    <string name="browser_download">Download</string>
+    <string name="browser_videos_title">Which video do you want to download?</string>
+    <!-- A video the page gave no name: the page's title, then its number in the list. -->
+    <string name="browser_video_numbered">%1$s – video %2$d</string>
+    <string name="browser_playing_not_found_title">Couldn\'t find this video\'s link</string>
+    <string name="browser_playing_not_found_message">Open the post\'s Share menu and choose AHGrab, or tap the video to open it on its own and try Download again.</string>
+    <string name="browser_add_site">Add site</string>
+    <string name="browser_add_site_title">Add a site</string>
+    <string name="browser_site_name">Name</string>
+    <string name="browser_site_url">Website address</string>
+    <string name="browser_site_url_hint" translatable="false">example.com</string>
+    <string name="browser_site_invalid">That does not look like a website address</string>
+    <string name="browser_site_duplicate">That site is already in your list</string>
+    <string name="browser_remove_site_title">Remove %1$s?</string>
+    <string name="browser_clear_data">Clear browser data and sign-ins</string>
+
+    <string name="clipboard_title">Link copied — download it?</string>
+    <string name="clipboard_download">Download</string>
+    <string name="clipboard_ignore">Ignore</string>
+    <string name="tab_downloads_active">Downloads (%1$d)</string>
+
+    <string name="duplicate_title">Already downloaded</string>
+    <string name="duplicate_message_when">You saved this %2$s at %1$s. Download it again?</string>
+    <string name="duplicate_message">You have already saved this at %1$s. Download it again?</string>
+    <string name="duplicate_download_again">Download again</string>
+    <string name="duplicate_unknown_quality">an earlier quality</string>
+
+    <string name="downloads_empty">Videos you download show up here, with their progress.</string>
+    <string name="downloads_clear_finished">Clear finished</string>
+    <string name="downloads_remove_title">Remove download</string>
+    <string name="downloads_remove_message">Delete the saved file too, or just remove it from this list?</string>
+    <string name="downloads_delete_file">Delete file</string>
+    <string name="downloads_keep_file">Keep file</string>
+
+    <string name="status_reading_link">Reading link…</string>
+    <string name="sheet_checking">Checking available qualities…</string>
+    <string name="status_preparing">Preparing engine…</string>
+    <string name="status_starting">Starting…</string>
+    <!-- Title given to a download whose link came without one. -->
+    <string name="download_untitled">Video</string>
+    <string name="status_downloading">Downloading…</string>
+    <!-- A running download's progress: "42% of 29.3 MB", then speed and time left. -->
+    <string name="status_progress">%1$d%% of %2$s</string>
+    <string name="status_progress_left">%1$s left</string>
+    <string name="status_saving">Saving to gallery…</string>
+    <string name="status_saved_to">Saved to %1$s</string>
+    <string name="status_completed">Saved</string>
+    <string name="status_queued">Waiting…</string>
+    <string name="status_paused">Paused</string>
+    <string name="status_paused_interrupted">Paused when the app closed</string>
+    <!-- Waiting to try a download again by itself after the connection failed: "(2/3)". -->
+    <string name="status_retrying_network">Network problem, trying again (%1$d/%2$d)</string>
+    <string name="status_paused_time_limit">Paused: Android limits how long downloads can run in the background each day. Open AHGrab and tap Resume to carry on.</string>
+    <string name="status_resumes_from">Paused at %1$d%% · resumes from here</string>
+
+    <!-- Several links pasted or shared at once -->
+    <string name="links_title">Several links</string>
+    <string name="links_count">%1$d links</string>
+    <string name="links_playlist_row">This is a playlist. Paste it on its own.</string>
+    <string name="playlist_title">Playlist</string>
+    <string name="playlist_loading">Reading playlist…</string>
+    <string name="playlist_empty">No videos found in this playlist</string>
+    <string name="playlist_count">%1$d videos</string>
+    <string name="playlist_truncated">Showing the first %1$d only</string>
+    <string name="playlist_select_all">Select all</string>
+    <string name="playlist_select_none">Select none</string>
+    <string name="playlist_download">Download %1$d videos</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_updating">Updating…</string>
+    <string name="status_engine_version">Engine updated: %1$s</string>
+
+    <string name="option_best_quality">Best quality</string>
+    <string name="option_audio_only">Audio only</string>
+
+    <string name="error_title">Could not read this link</string>
+    <string name="error_no_link">No link found in what you shared</string>
+    <string name="error_engine">Download engine failed to start</string>
+    <string name="error_no_file">Download produced no file</string>
+    <string name="error_save">Could not save to gallery. The download is kept: free up some space, then tap Retry.</string>
+    <string name="error_storage_permission">AHGrab needs storage access to save on this Android version. Allow it in Settings → Apps → AHGrab → Permissions, then tap Retry.</string>
+    <string name="error_update">Update failed</string>
+    <string name="error_generic">Download failed</string>
+    <string name="error_no_player">No app can play this file</string>
+
+    <string name="error_needs_sign_in">This video needs a signed-in account. Open it in the Browse tab, sign in there, then download it again.</string>
+    <string name="error_video_gone">This video is private, removed, or no longer available.</string>
+    <string name="error_geo_blocked">This video is blocked in your region.</string>
+    <string name="error_is_live">This is a live stream. Wait until it has finished, then download it.</string>
+    <string name="error_rate_limited">The site is limiting requests right now. Wait a few minutes, then retry.</string>
+    <string name="error_engine_stale">The site changed how it serves video. In Settings (the gear on Home), tap Update now under Download engine, then retry.</string>
+    <string name="error_forbidden">The site refused the download. In Settings (the gear on Home), tap Update now under Download engine, then retry. If it still fails, open the video in the Browse tab, sign in, and download it from there.</string>
+    <string name="error_forbidden_engine_current">The site refused the download, and the download engine is already up to date. Open the video in the Browse tab, sign in, and download it from there. If you are already signed in, the site may be blocking downloads for a while: try again later.</string>
+    <string name="error_no_space">Not enough storage left on this device.</string>
+    <string name="error_offline">Could not reach the site. Check your connection, then retry.</string>
+    <string name="error_missing_part">Part of the video could not be downloaded, so it was not saved. Retry in a while.</string>
+    <string name="error_nothing_to_download">No downloadable video found at that link.</string>
+    <string name="error_convert_failed">Downloaded, but the file could not be converted.</string>
+
+    <string name="action_back">Back</string>
+    <!-- Written as \u0020: a plain trailing space is trimmed when the resource is compiled. -->
+    <string name="list_separator" translatable="false">,\u0020</string>
+
+    <string name="exit_title">Exit AHGrab?</string>
+    <string name="exit_message">Downloads that are running carry on in the background.</string>
+    <string name="exit_confirm">Exit</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="settings_wifi_only">Wi-Fi only</string>
+    <string name="settings_wifi_only_detail">Downloads never use mobile data. A new download waits for Wi-Fi; one that is running pauses if the phone leaves Wi-Fi, and carries on by itself when Wi-Fi is back.</string>
+    <string name="settings_speed_limit">Speed limit</string>
+    <string name="settings_speed_limit_detail">The total download speed. With a limit, downloads run one at a time. Applies to downloads that start after you change it.</string>
+    <string name="settings_speed_unlimited">Unlimited</string>
+    <string name="settings_speed_kb">%1$d KB/s</string>
+    <string name="settings_speed_mb">%1$d MB/s</string>
+    <string name="settings_subtitles">Subtitles</string>
+    <string name="settings_subtitles_detail">Add the video\'s own subtitles to the file when it has them. If they cannot be fetched, the video is still saved.</string>
+
+    <string name="status_waiting_wifi">Waiting for Wi-Fi. It starts by itself when the phone is on Wi-Fi, or turn off Wi-Fi only in Settings.</string>
+    <string name="status_subs_none">no subtitles available</string>
+    <string name="status_subs_failed">subtitles could not be downloaded</string>
+
+    <string name="playlist_skipped">Queued %1$d. Skipped %2$d: %3$s.</string>
+    <string name="playlist_nothing_new">Nothing new to download: %1$s.</string>
+    <string name="playlist_skip_saved">already saved %1$d</string>
+    <string name="playlist_skip_in_progress">already downloading %1$d</string>
+    <string name="playlist_skip_repeated">repeated in this playlist %1$d</string>
+
+    <string name="duplicate_open_previous">Open earlier file</string>
+    <string name="file_missing">The earlier file was moved or deleted. You can download it again.</string>
+
+    <string name="home_hero_title">Download a video</string>
+    <string name="home_paste">Paste</string>
+    <string name="home_paste_none">No link on the clipboard</string>
+    <string name="home_recent">Recent</string>
+    <string name="home_see_all">See all</string>
+    <string name="home_how_title">How it works</string>
+    <string name="home_how_1">Share a video to AHGrab, or paste its link</string>
+    <string name="home_how_2">Pick a quality, or MP3 for audio</string>
+    <string name="home_how_3">It is saved to your gallery</string>
+    <string name="downloads_empty_title">No downloads yet</string>
+    <string name="downloads_empty_action">Paste a link</string>
+    <string name="settings_section_downloads">Downloads</string>
+    <!-- Ink & Volt redesign -->
+    <string name="home_in_progress">In progress</string>
+    <string name="downloads_filter_all">All</string>
+    <string name="downloads_filter_unfinished">Unfinished</string>
+    <string name="downloads_filter_saved">Saved</string>
+    <string name="downloads_filter_failed_cancelled">Failed or cancelled</string>
+    <string name="downloads_filter_count">%1$s · %2$d</string>
+    <string name="downloads_filter_none">Nothing here right now</string>
+    <string name="downloads_kind_video">Videos</string>
+    <string name="downloads_kind_audio">Audio</string>
+    <string name="downloads_kind_none_video">No videos here right now</string>
+    <string name="downloads_kind_none_audio">No audio here right now</string>
+    <string name="action_share">Share</string>
+    <string name="share_not_readable">AHGrab can no longer read this file. Share it from your gallery.</string>
+    <string name="share_failed">Couldn\'t share this file</string>
+    <string name="browser_sites">Sites</string>
+    <string name="sheet_video">Video</string>
+    <string name="sheet_audio">Audio</string>
+    <!-- Appearance -->
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme">Theme</string>
+    <string name="settings_theme_detail">System follows your phone\'s light or dark setting.</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <!-- Confirmations and fixes -->
+    <string name="downloads_clear_finished_title">Clear finished downloads?</string>
+    <string name="downloads_clear_finished_message">Removes every saved, failed and cancelled download from this list. Saved videos stay in your gallery.</string>
+    <string name="browser_clear_data_title">Clear browser data?</string>
+    <string name="browser_clear_data_message">You will be signed out of every site in Browse, and what sites saved in the browser (settings, offline data), the history and the cache are deleted. Downloads that need a sign-in will need it again.</string>
+    <string name="browser_clear_data_confirm">Clear</string>
+    <string name="browser_back_to_page">Back to the open page</string>
+    <string name="playlist_quality">Quality</string>
+    <plurals name="home_more_in_progress">
+        <item quantity="one">%1$d more in progress</item>
+        <item quantity="other">%1$d more in progress</item>
+    </plurals>
+    <string name="engine_reading_version">yt-dlp: reading version…</string>
+    <string name="engine_version_unknown">yt-dlp: version not known yet. It is set up with the first download.</string>
+    <string name="browser_remove_site_hint">Touch and hold a site you added to remove it.</string>
+    <string name="browser_page_gone">The page stopped working and was closed. Your downloads were not affected.</string>
+    <string name="browser_page_gone_reload">Reload</string>
+    <string name="settings_language">Language</string>
+
+    <!-- Settings, at the very bottom: the maker's other app. -->
+    <string name="other_app_section">My other app</string>
+    <string name="other_app_omniplay_title" translatable="false">OmniPlay</string>
+    <string name="other_app_omniplay_detail">Watch downloaded videos and listen to your music, with no ads</string>
+    <string name="other_app_open_failed">Couldn\'t open the page. No browser was found on this phone.</string>
+
+    <!-- Feedback and crash reports -->
+    <string name="feedback_section">Feedback</string>
+    <string name="feedback_give">Send feedback</string>
+    <string name="feedback_give_detail">Tell us what works and what doesn\'t</string>
+    <string name="feedback_report_problem">Report problem</string>
+    <string name="feedback_rating_label">How would you rate the app?</string>
+    <string name="feedback_star">%1$d of 5 stars</string>
+    <string name="feedback_message_hint">What happened, or what would you like?</string>
+    <string name="feedback_contact_hint">Phone or email (optional, for a reply)</string>
+    <string name="feedback_error_label">Error that will be sent</string>
+    <string name="feedback_privacy">Also sent: app version, Android version and phone model. Never your video links.</string>
+    <string name="feedback_send">Send</string>
+    <string name="usage_count_title">Send usage count</string>
+    <string name="usage_count_detail">Once a day you use the app: a random number made on this phone, the app version and the Android version, so we know how many people use AHGrab. Never your name, links or videos.</string>
+    <string name="feedback_sent">Thanks! Sent.</string>
+    <string name="feedback_failed">Couldn\'t send. Check your internet and try again.</string>
+    <string name="crash_prompt_title">AHGrab closed unexpectedly</string>
+    <string name="crash_prompt_message">Send a report of what went wrong? It holds no video links.</string>
+    <string name="crash_prompt_dont">Don\'t send</string>
+
+    <!-- Where finished downloads are saved (Settings → Downloads). -->
+    <string name="settings_save_folder">Save to</string>
+    <string name="settings_save_folder_default">Default: videos in Movies/AHGrab, MP3 in Music/AHGrab</string>
+    <string name="settings_save_folder_detail">Pick a folder on the phone or on an SD card. Videos and MP3 both go there when they finish; while downloading, files stay inside the app.</string>
+    <string name="settings_save_folder_unavailable">This folder cannot be used right now: the SD card may be out, the folder deleted, or access lost. Downloads are saved to the default folders until it is back. If it does not come back, choose a folder again.</string>
+    <string name="settings_save_folder_choose">Choose folder</string>
+    <string name="settings_save_folder_change">Change folder</string>
+    <string name="settings_save_folder_reset">Use default</string>
+    <string name="settings_save_folder_no_picker">This phone has no folder picker.</string>
+    <string name="settings_save_folder_not_kept">Android did not allow access to that folder. Try another one.</string>
+    <string name="save_folder_phone">Phone storage</string>
+    <string name="save_folder_sd_card">SD card</string>
+    <!-- %1$s: the default folder the file went to, %2$s: the folder the user picked. -->
+    <string name="status_folder_fallback_permission">Saved to %1$s instead: AHGrab can no longer use %2$s. Choose the folder again in Settings.</string>
+    <string name="status_folder_fallback_missing">Saved to %1$s instead: %2$s was not found. Is the SD card in?</string>
+    <string name="status_folder_fallback_write">Saved to %1$s instead: could not write to %2$s. It may be full.</string>
+    <string name="file_no_access">AHGrab can no longer open this folder. Choose it again in Settings.</string>
+    <string name="status_folder_fallback_too_large">Saved to %1$s instead: the file is over 4 GB, more than %2$s can hold in one file (SD cards formatted FAT32 cannot).</string>
+    <!-- Why a picked folder could not be used; completes error_folder_needs_permission and error_folder_and_default. -->
+    <string name="folder_reason_permission">AHGrab can no longer use it</string>
+    <string name="folder_reason_missing">it was not found (is the SD card in?)</string>
+    <string name="folder_reason_write">writing failed (it may be full)</string>
+    <string name="folder_reason_too_large">the file is over 4 GB, more than the SD card can hold in one file</string>
+    <!-- %1$s: the folder the user picked, %2$s: one of the folder_reason_* texts. -->
+    <string name="error_folder_needs_permission">Could not save to %1$s: %2$s. Saving to the default folder instead needs storage access: allow it in Settings → Apps → AHGrab → Permissions, then tap Retry. Or choose another folder in AHGrab\'s Settings.</string>
+    <string name="error_folder_and_default">Could not save to %1$s (%2$s), nor to the gallery. The download is kept: free up some space, then tap Retry.</string>
+    <string name="file_folder_away">The folder of this file is not available. Is the SD card in?</string>
+    <string name="remove_folder_away">File not deleted. Put the SD card back in and try again.</string>
+    <!-- Quick Settings tile. Its label is the brand, so it is not translated. -->
+    <string name="tile_label" translatable="false">@string/app_name</string>
+    <string name="tile_subtitle">Download copied link</string>
+    <string name="settings_tile_add">Add to Quick Settings</string>
+    <string name="settings_tile_add_detail">A AHGrab button in the notification shade. Copy a video link, tap the button, and pick a quality.</string>
+    <string name="tile_already_added">AHGrab is already in Quick Settings</string>
+    <string name="tile_add_manually">Couldn\'t add it from here. Edit Quick Settings in the notification shade and drag AHGrab in.</string>
+    <!-- Sizes in the quality picker. %1$s is a number already written in the language's digits. -->
+    <string name="size_kb">%1$s KB</string>
+    <string name="size_mb">%1$s MB</string>
+    <string name="size_gb">%1$s GB</string>
+    <!-- A size that is an estimate, as shown: "≈ 245 MB". The sign reads the same in every language. -->
+    <string name="size_approx" translatable="false">≈ %1$s</string>
+    <!-- The same, as a screen reader says it. -->
+    <string name="size_approx_spoken">about %1$s</string>
+    <string name="storage_free">Free on phone: %1$s</string>
+    <string name="size_low_space">Not enough space</string>
+    <string name="low_space_title">Not enough space</string>
+    <string name="low_space_message">Saving this needs about %1$s of free space for a while: the download, plus a copy of the finished file while it is put in place. Your phone has %2$s free, so it may fail partway. Free up some space first, or tap Download anyway.</string>
+    <string name="low_space_download_anyway">Download anyway</string>
+
+    <!-- Browse: address bar, page controls, errors, link menu -->
+    <string name="browser_back">Back</string>
+    <string name="browser_forward">Forward</string>
+    <string name="browser_reload">Reload</string>
+    <string name="browser_stop">Stop loading</string>
+    <string name="browser_clear_address">Clear</string>
+    <string name="browser_error_unreachable_title">Couldn\'t reach this site</string>
+    <string name="browser_error_unreachable_message">Check that the phone is connected to the internet.</string>
+    <string name="browser_error_other_title">This page didn\'t open</string>
+    <string name="browser_error_other_message">The site may be down, or the address may be wrong.</string>
+    <string name="browser_error_insecure_title">This site isn\'t secure</string>
+    <string name="browser_error_insecure_message">Its security certificate isn\'t valid, so AHGrab didn\'t open the page.</string>
+    <string name="browser_retry">Try again</string>
+    <string name="browser_file_downloading">Downloading %1$s. You\'ll find it in Downloads.</string>
+    <string name="browser_file_cannot">This file can\'t be downloaded from here.</string>
+    <string name="browser_file_needs_storage">Allow AHGrab to save files, then try again.</string>
+    <string name="browser_file_risky_title">Download this file?</string>
+    <string name="browser_file_risky_message">%1$s can install or run something on your phone. Download it only if you trust this site.</string>
+    <string name="browser_file_risky_confirm">Download</string>
+    <string name="browser_link_download">Download this link</string>
+    <string name="browser_link_copy">Copy link</string>
+    <string name="browser_link_copied">Link copied</string>
+    <string name="browser_download_hint">Play a video to download it</string>
+
+    <!-- Browse: suggestions, menu, history -->
+    <string name="browser_menu">More options</string>
+    <string name="browser_bookmark_add">Add to saved pages</string>
+    <string name="browser_bookmark_remove">Remove from saved pages</string>
+    <string name="browser_history">History</string>
+    <string name="browser_saved_pages">Saved pages</string>
+    <string name="browser_saved_added">Page saved</string>
+    <string name="browser_saved_removed">Removed from saved pages</string>
+    <string name="browser_saved_undo">Undo</string>
+    <string name="browser_see_all">See all</string>
+    <string name="browser_saved_empty">No saved pages yet. On a page, open ⋮ and tap \"Add to saved pages\".</string>
+    <string name="browser_share_page">Share page</string>
+    <string name="browser_find_in_page">Find in page</string>
+    <string name="browser_find_previous">Previous match</string>
+    <string name="browser_find_next">Next match</string>
+    <string name="browser_find_close">Close find</string>
+    <string name="browser_desktop_site">Desktop site</string>
+    <string name="browser_open_elsewhere">Open in another browser</string>
+    <string name="browser_no_other_browser">No other browser on this phone</string>
+    <string name="browser_recent">Recently visited</string>
+    <string name="browser_all_history">All history</string>
+    <string name="browser_history_search">Search history</string>
+    <string name="browser_history_empty">Nothing here yet</string>
+    <string name="browser_copied_link">Copied link</string>
+    <string name="browser_fill_suggestion">Put “%1$s” in the address bar</string>
+    <string name="browser_video_prompt">Download this video?</string>
+    <string name="browser_close_prompt">Close</string>
+    <string name="settings_search_suggestions">Search suggestions</string>
+    <string name="settings_search_suggestions_detail">While you type in Browse, Google suggests searches. Off: only your own earlier searches and pages on this phone are suggested, and nothing is sent.</string>
+    <string name="browser_find_count" translatable="false">%1$d/%2$d</string>
+    <string name="browser_voice_search">Search by voice</string>
+    <string name="browser_voice_prompt">Say what to search for</string>
+    <string name="browser_forget_search">Forget the search “%1$s”</string>
+    <string name="browser_tabs">Tabs</string>
+    <string name="browser_new_tab">New tab</string>
+    <string name="browser_new_private_tab">New private tab</string>
+    <string name="browser_private_tab">Private tab</string>
+    <string name="browser_private_note">Pages you open here are not kept in your history or searches, and this tab\'s cookies and sign-ins are deleted when the last private tab closes.</string>
+    <string name="browser_close_tab">Close tab</string>
+    <string name="browser_popup_close">Close this window</string>
+    <string name="browser_open_in_new_tab">Open in new tab</string>
+    <string name="browser_opened_in_new_tab">Opened in a new tab</string>
+    <string name="browser_too_many_tabs">Close a tab first: no more can be open</string>
+    <string name="browser_most_visited">Most visited</string>
+    <string name="browser_text_size">Text size</string>
+    <string name="browser_text_small">Small</string>
+    <string name="browser_text_normal">Normal</string>
+    <string name="browser_text_large">Large</string>
+    <string name="browser_translate">Translate to Bengali</string>
+    <string name="browser_add_to_home">Add to Home screen</string>
+    <string name="browser_add_to_home_unsupported">This phone\'s Home screen does not take shortcuts</string>
+    <plurals name="browser_tabs_open">
+        <item quantity="one">%1$d tab open</item>
+        <item quantity="other">%1$d tabs open</item>
+    </plurals>
+</resources>

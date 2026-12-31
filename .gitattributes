@@ -1,0 +1,8 @@
+# Signed release fixtures are verified byte for byte: a CRLF conversion on checkout
+# would make a genuine signature fail.
+app/src/test/resources/ytdlp/** -text
+
+# The prebuilt ffmpeg is checked against its SHA256SUMS on every build, components.txt
+# included, so none of it may be converted. build.sh runs in a POSIX shell.
+app/ffmpeg/prebuilt/** -text
+app/ffmpeg/build.sh text eol=lf

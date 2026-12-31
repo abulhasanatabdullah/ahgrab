@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="ic_launcher_background">#3FA8FF</color>
+    <!--
+      The window behind the Compose UI, so the moment before the first frame already has
+      the screen's own colour. Must match `background` in ui/Theme.kt.
+    -->
+    <color name="window_background_light">#F3F7FC</color>
+    <color name="window_background_dark">#0A1430</color>
+</resources>

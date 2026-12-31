@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_night">রাতের ডাউনলোড</string>
+
+    <string name="night_when_label">কখন</string>
+    <string name="night_when_now">এখন</string>
+    <string name="night_when_night">রাতের প্যাকেজে · %1$s</string>
+    <string name="night_when_hint_end">রাতের প্যাকেজের অপেক্ষায় থাকবে: অ্যাপ বন্ধ থাকলেও %1$s-এ নিজে থেকে শুরু হবে, আর %2$s-এ থামবে।</string>
+    <string name="night_when_hint_no_end">রাতের প্যাকেজের অপেক্ষায় থাকবে: অ্যাপ বন্ধ থাকলেও %1$s-এ নিজে থেকে শুরু হবে।</string>
+    <string name="night_when_hint_now_end">রাতের প্যাকেজের সময় এখন চলছে, তাই এখনই শুরু হবে আর %1$s-এ থামবে।</string>
+    <string name="night_when_hint_now_no_end">রাতের প্যাকেজের সময় এখন চলছে, তাই এখনই শুরু হবে।</string>
+
+    <string name="night_exact_title">ফোন ঘুমিয়ে থাকলেও ঠিক সময়ে শুরু হবে?</string>
+    <string name="night_exact_text">অ্যাপ বন্ধ আর পর্দা নিভে থাকা অবস্থায় %1$s-এ নিজে থেকে শুরু করতে AHGrab-এর Android-এর \"অ্যালার্ম ও রিমাইন্ডার\" (Alarms &amp; reminders) অনুমতি লাগবে। অনুমতি না দিলেও রাতের ডাউনলোড রাতের অপেক্ষায় থাকবে, তবে Android দেরিতে শুরু করতে পারে, আর শুরু করতে হয়তো একটা নোটিফিকেশনে ট্যাপ করতে হবে।</string>
+    <string name="night_exact_allow">অনুমতি দিন</string>
+    <string name="night_exact_later">এখন না</string>
+
+    <string name="night_starts_at">%1$s-এ শুরু হবে · রাতের প্যাকেজ</string>
+    <string name="action_start_now">এখনই শুরু করুন</string>
+    <string name="status_waiting_night">রাতের প্যাকেজের অপেক্ষায়</string>
+
+    <string name="night_section">রাতের প্যাকেজ</string>
+    <string name="night_start">শুরুর সময়</string>
+    <string name="night_start_detail">রাতের প্যাকেজের জন্য বেছে নেওয়া ডাউনলোড অ্যাপ বন্ধ আর পর্দা নিভে থাকলেও এই সময়ে নিজে থেকে শুরু হবে।</string>
+    <string name="night_end">শেষের সময়ে থামুক</string>
+    <string name="night_end_detail">তখনো চলতে থাকা রাতের ডাউনলোড যতটুকু নামানো হয়েছে তা রেখে থেমে যাবে, আর পরের রাতে আবার চলবে।</string>
+    <string name="night_end_time">শেষের সময়</string>
+    <string name="night_wifi_note">শুধু Wi-Fi চালু থাকলেও রাতের ডাউনলোড মোবাইল ডেটা ব্যবহার করবে, কারণ রাতের প্যাকেজ মোবাইল ডেটারই।</string>
+    <string name="night_exact_off">অ্যালার্ম ও রিমাইন্ডার বন্ধ আছে</string>
+    <string name="night_exact_off_detail">শুরু দেরিতে হতে পারে, আর একটা নোটিফিকেশনে ট্যাপ করতে হতে পারে। অনুমতি দিতে ট্যাপ করুন।</string>
+    <string name="night_battery">ব্যাটারি অপ্টিমাইজেশন চালু আছে</string>
+    <string name="night_battery_detail">কিছু ফোনে (Realme, Xiaomi, Oppo, Vivo ইত্যাদি) এর কারণে পেছনের ডাউনলোড থেমে যায়। AHGrab-কে পেছনে চলতে দিতে ট্যাপ করুন।</string>
+
+    <string name="night_notify_started_title">রাতের ডাউনলোড শুরু হয়েছে</string>
+    <plurals name="night_notify_started_text">
+        <item quantity="one">রাতের প্যাকেজে %1$d টি ডাউনলোড চলছে।</item>
+        <item quantity="other">রাতের প্যাকেজে %1$d টি ডাউনলোড চলছে।</item>
+    </plurals>
+    <string name="night_notify_finished_title">রাতের ডাউনলোড</string>
+    <plurals name="night_notify_saved">
+        <item quantity="one">%1$d টি সেভ হয়েছে</item>
+        <item quantity="other">%1$d টি সেভ হয়েছে</item>
+    </plurals>
+    <plurals name="night_notify_failed">
+        <item quantity="one">%1$d টি ব্যর্থ</item>
+        <item quantity="other">%1$d টি ব্যর্থ</item>
+    </plurals>
+    <plurals name="night_notify_waiting">
+        <item quantity="one">%1$d টি %2$s-এ আবার চলবে</item>
+        <item quantity="other">%1$d টি %2$s-এ আবার চলবে</item>
+    </plurals>
+    <string name="night_notify_ready_title">রাতের ডাউনলোড অপেক্ষায় আছে</string>
+    <string name="night_notify_ready_text">Android নিজে থেকে শুরু করতে দেয়নি। এখনই শুরু করতে ট্যাপ করুন।</string>
+    <string name="night_start_blocked">%1$s-এ শুরু হতে পারেনি · এখনই শুরু করুন চাপুন</string>
+    <string name="night_notify_limited_title">রাতের ডাউনলোড আপাতত থেমে আছে</string>
+    <string name="night_notify_limited_text">পেছনে ডাউনলোডের জন্য Android-এর দৈনিক সময় শেষ। আবার শুরু করতে AHGrab খুলুন; না খুললে পরের রাতে আবার চলবে।</string>
+</resources>

@@ -1,0 +1,382 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  বাংলা। বোতাম আর ট্যাবের নাম অন্য মেসেজে উল্লেখ করা হলে হুবহু একই লেখা
+  ব্যবহার করুন: হোম, ব্রাউজ, ডাউনলোড, "এখনই আপডেট", "আবার চেষ্টা", "চালিয়ে যান"।
+-->
+<resources>
+    <string name="share_label">AHGrab দিয়ে ডাউনলোড</string>
+
+    <string name="channel_progress">চলমান ডাউনলোড</string>
+    <string name="channel_done">শেষ হওয়া ডাউনলোড</string>
+    <string name="channel_update">অ্যাপ আপডেট</string>
+
+    <string name="app_section">অ্যাপ</string>
+    <string name="app_version">AHGrab %1$s (বিল্ড %2$d)</string>
+    <string name="update_check">আপডেট আছে কিনা দেখুন</string>
+    <string name="update_checking">দেখা হচ্ছে…</string>
+    <string name="update_none">আপনি সর্বশেষ ভার্সন ব্যবহার করছেন</string>
+    <string name="update_check_failed">আপডেট সার্ভারে পৌঁছানো যায়নি</string>
+    <string name="update_download_failed">ডাউনলোড ব্যর্থ হয়েছে</string>
+    <string name="update_available_title">AHGrab %1$s এসেছে</string>
+    <string name="update_no_notes">রিলিজ নোট নেই।</string>
+    <string name="update_install">ডাউনলোড করে ইনস্টল করুন</string>
+    <string name="update_later">পরে</string>
+    <string name="update_downloading">আপডেট ডাউনলোড হচ্ছে… %1$d%%</string>
+    <string name="update_permission_title">অ্যাপ ইনস্টলের অনুমতি দিন</string>
+    <string name="update_permission_text">AHGrab নিজের আপডেট নিজে ইনস্টল করতে Android-এ আপনার অনুমতি লাগবে। \"এই উৎস থেকে অনুমতি দিন\" চালু করে আবার চেষ্টা করুন।</string>
+    <string name="update_open_settings">সেটিংস খুলুন</string>
+    <string name="update_prompt_title">AHGrab-এর নতুন সংস্করণ এসেছে</string>
+    <string name="update_prompt_text">নতুন সব সুবিধা পেতে আপডেট করুন</string>
+    <string name="update_prompt_short">নতুন সংস্করণ এসেছে</string>
+    <string name="update_prompt_action">আপডেট করুন</string>
+    <string name="update_prompt_action_short">আপডেট</string>
+
+    <string name="home_hint">লিংক পেস্ট করুন, অথবা YouTube, Facebook, Instagram, TikTok বা X থেকে ভিডিও শেয়ার করে AHGrab বেছে নিন।</string>
+    <string name="home_paste_label">ভিডিওর লিংক দিন</string>
+    <string name="home_fetch">কোয়ালিটি দেখুন</string>
+    <string name="home_update_engine">এখনই আপডেট</string>
+
+    <string name="engine_section">ডাউনলোড ইঞ্জিন</string>
+    <string name="engine_status">yt-dlp %1$s · চেক করা হয়েছে %2$s</string>
+    <string name="engine_bundled">yt-dlp %1$s · অ্যাপের সাথে আসা ভার্সন</string>
+    <string name="engine_auto_note">দিনে একবার নতুন yt-dlp আছে কিনা দেখে, আর শুধু yt-dlp-এর নিজস্ব ডিজিটাল সই থাকলেই সেটা ইনস্টল করে।</string>
+
+    <string name="action_cancel">বাতিল</string>
+    <string name="action_close">বন্ধ</string>
+    <string name="action_open">খুলুন</string>
+    <string name="action_retry">আবার চেষ্টা</string>
+    <string name="action_remove">সরান</string>
+    <string name="action_pause">থামান</string>
+    <string name="action_resume">চালিয়ে যান</string>
+
+    <string name="tab_home">হোম</string>
+    <string name="tab_browse">ব্রাউজ</string>
+    <string name="tab_downloads">ডাউনলোড</string>
+
+    <string name="browser_address_hint">খুঁজুন বা লিংক লিখুন</string>
+    <string name="browser_shortcuts_hint">একটা সাইট খুলুন, ভিডিও চালান, তারপর যে ডাউনলোড বোতাম আসবে সেটা চাপুন।</string>
+    <string name="browser_download">ডাউনলোড</string>
+    <string name="browser_videos_title">কোন ভিডিওটা ডাউনলোড করবেন?</string>
+    <string name="browser_video_numbered">%1$s – ভিডিও %2$d</string>
+    <string name="browser_playing_not_found_title">ভিডিওর লিংক পাওয়া যায়নি</string>
+    <string name="browser_playing_not_found_message">পোস্টের Share মেনু খুলে AHGrab বেছে নিন। অথবা ভিডিওতে চাপ দিয়ে সেটা আলাদা করে খুলুন, তারপর আবার ডাউনলোড চাপুন।</string>
+    <string name="browser_add_site">সাইট যোগ</string>
+    <string name="browser_add_site_title">একটা সাইট যোগ করুন</string>
+    <string name="browser_site_name">নাম</string>
+    <string name="browser_site_url">ওয়েবসাইটের ঠিকানা</string>
+    <string name="browser_site_invalid">এটা ওয়েবসাইটের ঠিকানা বলে মনে হচ্ছে না</string>
+    <string name="browser_site_duplicate">এই সাইট আগে থেকেই তালিকায় আছে</string>
+    <string name="browser_remove_site_title">%1$s সরাবেন?</string>
+    <string name="browser_clear_data">ব্রাউজারের ডেটা আর সাইন-ইন মুছুন</string>
+
+    <string name="clipboard_title">লিংক কপি হয়েছে, ডাউনলোড করবেন?</string>
+    <string name="clipboard_download">ডাউনলোড</string>
+    <string name="clipboard_ignore">থাক</string>
+    <string name="tab_downloads_active">ডাউনলোড (%1$d)</string>
+
+    <string name="duplicate_title">আগেই ডাউনলোড করা হয়েছে</string>
+    <string name="duplicate_message_when">আপনি এটা %2$s সেভ করেছেন (%1$s)। আবার ডাউনলোড করবেন?</string>
+    <string name="duplicate_message">আপনি এটা আগেই সেভ করেছেন (%1$s)। আবার ডাউনলোড করবেন?</string>
+    <string name="duplicate_download_again">আবার ডাউনলোড</string>
+    <string name="duplicate_unknown_quality">আগের একটা কোয়ালিটি</string>
+
+    <string name="downloads_empty">যে ভিডিও ডাউনলোড করবেন, অগ্রগতিসহ এখানে দেখা যাবে।</string>
+    <string name="downloads_clear_finished">শেষ হওয়াগুলো সরান</string>
+    <string name="downloads_remove_title">ডাউনলোড সরান</string>
+    <string name="downloads_remove_message">সেভ করা ফাইলও মুছে ফেলবেন, নাকি শুধু এই তালিকা থেকে সরাবেন?</string>
+    <string name="downloads_delete_file">ফাইল মুছুন</string>
+    <string name="downloads_keep_file">ফাইল রাখুন</string>
+
+    <string name="status_reading_link">লিংক পড়া হচ্ছে…</string>
+    <string name="sheet_checking">কোন কোন কোয়ালিটি আছে দেখা হচ্ছে…</string>
+    <string name="status_preparing">ইঞ্জিন চালু হচ্ছে…</string>
+    <string name="status_starting">শুরু হচ্ছে…</string>
+    <string name="download_untitled">ভিডিও</string>
+    <string name="status_downloading">ডাউনলোড হচ্ছে…</string>
+    <string name="status_progress">%2$s-এর %1$d%%</string>
+    <string name="status_progress_left">%1$s বাকি</string>
+    <string name="status_saving">গ্যালারিতে সেভ হচ্ছে…</string>
+    <string name="status_saved_to">%1$s-এ সেভ হয়েছে</string>
+    <string name="status_completed">সেভ হয়েছে</string>
+    <string name="status_queued">অপেক্ষায়…</string>
+    <string name="status_paused">থামানো</string>
+    <string name="status_paused_interrupted">অ্যাপ বন্ধ হওয়ায় থেমে গেছে</string>
+    <string name="status_retrying_network">নেট সমস্যা, আবার চেষ্টা হচ্ছে (%1$d/%2$d)</string>
+    <string name="status_paused_time_limit">থেমে গেছে: ব্যাকগ্রাউন্ডে দিনে কতক্ষণ ডাউনলোড চলবে, Android তার একটা সীমা রাখে। AHGrab খুলে \"চালিয়ে যান\" চাপুন।</string>
+    <string name="status_resumes_from">%1$d%%-এ থেমেছে · এখান থেকেই আবার চলবে</string>
+
+    <string name="links_title">অনেকগুলো লিংক</string>
+    <string name="links_count">%1$dটা লিংক</string>
+    <string name="links_playlist_row">এটা প্লেলিস্ট। আলাদা করে পেস্ট করুন।</string>
+    <string name="playlist_title">প্লেলিস্ট</string>
+    <string name="playlist_loading">প্লেলিস্ট পড়া হচ্ছে…</string>
+    <string name="playlist_empty">এই প্লেলিস্টে কোনো ভিডিও পাওয়া যায়নি</string>
+    <string name="playlist_count">%1$dটা ভিডিও</string>
+    <string name="playlist_truncated">শুধু প্রথম %1$dটা দেখানো হচ্ছে</string>
+    <string name="playlist_select_all">সব বাছুন</string>
+    <string name="playlist_select_none">সব বাদ দিন</string>
+    <string name="playlist_download">%1$dটা ভিডিও ডাউনলোড</string>
+    <string name="status_cancelled">বাতিল হয়েছে</string>
+    <string name="status_updating">আপডেট হচ্ছে…</string>
+    <string name="status_engine_version">ইঞ্জিন আপডেট হয়েছে: %1$s</string>
+
+    <string name="option_best_quality">সেরা কোয়ালিটি</string>
+    <string name="option_audio_only">শুধু অডিও</string>
+
+    <string name="error_title">এই লিংক পড়া যায়নি</string>
+    <string name="error_no_link">শেয়ার করা লেখায় কোনো লিংক পাওয়া যায়নি</string>
+    <string name="error_engine">ডাউনলোড ইঞ্জিন চালু হয়নি</string>
+    <string name="error_no_file">ডাউনলোড শেষে কোনো ফাইল পাওয়া যায়নি</string>
+    <string name="error_save">গ্যালারিতে সেভ করা যায়নি। ডাউনলোড করা ফাইল রাখা আছে: কিছু জায়গা খালি করে \"আবার চেষ্টা\" চাপুন।</string>
+    <string name="error_storage_permission">এই Android ভার্সনে সেভ করতে AHGrab-এর স্টোরেজের অনুমতি লাগবে। সেটিংস → অ্যাপস → AHGrab → অনুমতি থেকে অনুমতি দিয়ে \"আবার চেষ্টা\" চাপুন।</string>
+    <string name="error_update">আপডেট ব্যর্থ হয়েছে</string>
+    <string name="error_generic">ডাউনলোড ব্যর্থ হয়েছে</string>
+    <string name="error_no_player">এই ফাইল চালানোর মতো কোনো অ্যাপ নেই</string>
+
+    <string name="error_needs_sign_in">এই ভিডিও দেখতে অ্যাকাউন্টে সাইন ইন করা লাগে। ব্রাউজ ট্যাবে ভিডিওটা খুলে সেখানে সাইন ইন করুন, তারপর আবার ডাউনলোড করুন।</string>
+    <string name="error_video_gone">ভিডিওটা প্রাইভেট, সরিয়ে ফেলা হয়েছে, অথবা আর পাওয়া যাচ্ছে না।</string>
+    <string name="error_geo_blocked">আপনার এলাকায় এই ভিডিও বন্ধ করা আছে।</string>
+    <string name="error_is_live">এটা একটা লাইভ স্ট্রিম। শেষ হওয়া পর্যন্ত অপেক্ষা করে তারপর ডাউনলোড করুন।</string>
+    <string name="error_rate_limited">সাইটটা এই মুহূর্তে বেশি অনুরোধ নিচ্ছে না। কয়েক মিনিট অপেক্ষা করে আবার চেষ্টা করুন।</string>
+    <string name="error_engine_stale">সাইটটা ভিডিও দেওয়ার পদ্ধতি বদলেছে। সেটিংসে (হোমের গিয়ার আইকন) \"ডাউনলোড ইঞ্জিন\"-এর নিচে \"এখনই আপডেট\" চাপুন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="error_forbidden">সাইটটা ডাউনলোড করতে দেয়নি। সেটিংসে (হোমের গিয়ার আইকন) \"ডাউনলোড ইঞ্জিন\"-এর নিচে \"এখনই আপডেট\" চাপুন, তারপর আবার চেষ্টা করুন। তাতেও না হলে ব্রাউজ ট্যাবে ভিডিওটা খুলে সাইন ইন করুন, আর সেখান থেকে ডাউনলোড করুন।</string>
+    <string name="error_forbidden_engine_current">সাইটটা ডাউনলোড করতে দেয়নি, আর ডাউনলোড ইঞ্জিন আগে থেকেই সর্বশেষ ভার্সনে আছে। ব্রাউজ ট্যাবে ভিডিওটা খুলে সাইন ইন করুন, আর সেখান থেকে ডাউনলোড করুন। সাইন ইন করা থাকলে সাইটটা হয়তো কিছুক্ষণের জন্য ডাউনলোড আটকে রেখেছে: পরে আবার চেষ্টা করুন।</string>
+    <string name="error_no_space">এই ডিভাইসে যথেষ্ট জায়গা নেই।</string>
+    <string name="error_offline">সাইটে পৌঁছানো যায়নি। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।</string>
+    <string name="error_missing_part">ভিডিওর কিছু অংশ নামানো যায়নি, তাই সেভ হয়নি। একটু পরে আবার চেষ্টা করুন।</string>
+    <string name="error_nothing_to_download">এই লিংকে ডাউনলোড করার মতো কোনো ভিডিও পাওয়া যায়নি।</string>
+    <string name="error_convert_failed">ডাউনলোড হয়েছে, কিন্তু ফাইলটা কনভার্ট করা যায়নি।</string>
+
+    <string name="action_back">ফিরে যান</string>
+
+    <string name="exit_title">AHGrab থেকে বের হবেন?</string>
+    <string name="exit_message">চলমান ডাউনলোড ব্যাকগ্রাউন্ডে চলতে থাকবে।</string>
+    <string name="exit_confirm">বের হন</string>
+
+    <string name="settings_title">সেটিংস</string>
+    <string name="settings_wifi_only">শুধু Wi-Fi</string>
+    <string name="settings_wifi_only_detail">ডাউনলোডে কখনো মোবাইল ডেটা খরচ হবে না। নতুন ডাউনলোড Wi-Fi-র অপেক্ষায় থাকবে; চলমান ডাউনলোড ফোন Wi-Fi ছাড়লে থেমে যাবে, আর Wi-Fi ফিরে এলে নিজে থেকেই আবার চলবে।</string>
+    <string name="settings_speed_limit">গতির সীমা</string>
+    <string name="settings_speed_limit_detail">মোট ডাউনলোড গতি। সীমা থাকলে ডাউনলোড একটার পর একটা চলে। বদলানোর পর যে ডাউনলোড শুরু হবে, সেগুলোতে এটা খাটবে।</string>
+    <string name="settings_speed_unlimited">সীমাহীন</string>
+    <string name="settings_speed_kb">%1$d KB/s</string>
+    <string name="settings_speed_mb">%1$d MB/s</string>
+    <string name="settings_subtitles">সাবটাইটেল</string>
+    <string name="settings_subtitles_detail">ভিডিওর নিজস্ব সাবটাইটেল থাকলে সেটা ফাইলে যোগ করা হবে। সাবটাইটেল আনা না গেলেও ভিডিও সেভ হবে।</string>
+
+    <string name="status_waiting_wifi">Wi-Fi-র অপেক্ষায়। ফোন Wi-Fi-তে এলে নিজে থেকেই শুরু হবে, অথবা সেটিংস থেকে শুধু Wi-Fi বন্ধ করুন।</string>
+    <string name="status_subs_none">কোনো সাবটাইটেল নেই</string>
+    <string name="status_subs_failed">সাবটাইটেল ডাউনলোড করা যায়নি</string>
+
+    <string name="playlist_skipped">%1$dটা ডাউনলোডে যোগ হয়েছে। %2$dটা বাদ: %3$s।</string>
+    <string name="playlist_nothing_new">নতুন কিছু ডাউনলোড করার নেই: %1$s।</string>
+    <string name="playlist_skip_saved">আগেই সেভ করা %1$dটা</string>
+    <string name="playlist_skip_in_progress">ডাউনলোড চলছে %1$dটা</string>
+    <string name="playlist_skip_repeated">এই প্লেলিস্টে একাধিকবার %1$dটা</string>
+
+    <string name="duplicate_open_previous">আগের ফাইল খুলুন</string>
+    <string name="file_missing">আগের ফাইলটা সরানো বা মুছে ফেলা হয়েছে। চাইলে আবার ডাউনলোড করতে পারেন।</string>
+
+    <string name="home_hero_title">ভিডিও ডাউনলোড করুন</string>
+    <string name="home_paste">পেস্ট</string>
+    <string name="home_paste_none">ক্লিপবোর্ডে কোনো লিংক নেই</string>
+    <string name="home_recent">সাম্প্রতিক</string>
+    <string name="home_see_all">সব দেখুন</string>
+    <string name="home_how_title">যেভাবে কাজ করে</string>
+    <string name="home_how_1">ভিডিও AHGrab-এ শেয়ার করুন, বা লিংক পেস্ট করুন</string>
+    <string name="home_how_2">কোয়ালিটি বাছুন, অডিওর জন্য MP3</string>
+    <string name="home_how_3">ভিডিও আপনার গ্যালারিতে সেভ হবে</string>
+    <string name="downloads_empty_title">এখনো কোনো ডাউনলোড নেই</string>
+    <string name="downloads_empty_action">লিংক দিন</string>
+    <string name="settings_section_downloads">ডাউনলোড</string>
+    <!-- Ink & Volt redesign -->
+    <string name="home_in_progress">চলছে</string>
+    <string name="downloads_filter_all">সব</string>
+    <string name="downloads_filter_unfinished">শেষ হয়নি</string>
+    <string name="downloads_filter_saved">সেভ করা</string>
+    <string name="downloads_filter_failed_cancelled">ব্যর্থ বা বাতিল</string>
+    <string name="downloads_filter_count">%1$s · %2$d</string>
+    <string name="downloads_filter_none">এখানে এখন কিছু নেই</string>
+    <string name="downloads_kind_video">ভিডিও</string>
+    <string name="downloads_kind_audio">অডিও</string>
+    <string name="downloads_kind_none_video">এখানে এখন কোনো ভিডিও নেই</string>
+    <string name="downloads_kind_none_audio">এখানে এখন কোনো অডিও নেই</string>
+    <string name="action_share">শেয়ার করুন</string>
+    <string name="share_not_readable">এই ফাইলটা AHGrab আর পড়তে পারছে না। গ্যালারি থেকে শেয়ার করুন।</string>
+    <string name="share_failed">ফাইলটা শেয়ার করা গেল না</string>
+    <string name="browser_sites">সাইট</string>
+    <string name="sheet_video">ভিডিও</string>
+    <string name="sheet_audio">অডিও</string>
+    <!-- চেহারা -->
+    <string name="settings_section_appearance">চেহারা</string>
+    <string name="settings_theme">থিম</string>
+    <string name="settings_theme_detail">সিস্টেম বাছলে ফোনের লাইট বা ডার্ক সেটিং মেনে চলে।</string>
+    <string name="settings_theme_system">সিস্টেম</string>
+    <string name="settings_theme_light">লাইট</string>
+    <string name="settings_theme_dark">ডার্ক</string>
+    <!-- নিশ্চিত করার প্রশ্ন আর ঠিক করা জিনিস -->
+    <string name="downloads_clear_finished_title">শেষ হওয়া ডাউনলোডগুলো তালিকা থেকে সরাবেন?</string>
+    <string name="downloads_clear_finished_message">সেভ করা, ব্যর্থ আর বাতিল সব ডাউনলোড এই তালিকা থেকে সরে যাবে। সেভ করা ভিডিও গ্যালারিতে থেকে যাবে।</string>
+    <string name="browser_clear_data_title">ব্রাউজারের ডেটা মুছবেন?</string>
+    <string name="browser_clear_data_message">ব্রাউজ ট্যাবে সব সাইট থেকে সাইন আউট হয়ে যাবে, সাইটগুলো ব্রাউজারে যা জমিয়ে রেখেছে (সেটিং, অফলাইন ডেটা), ইতিহাস আর ক্যাশ মুছে যাবে। সাইন-ইন লাগে এমন ডাউনলোডে আবার সাইন ইন করতে হবে।</string>
+    <string name="browser_clear_data_confirm">মুছুন</string>
+    <string name="browser_back_to_page">খোলা পেজে ফিরুন</string>
+    <string name="playlist_quality">কোয়ালিটি</string>
+    <plurals name="home_more_in_progress">
+        <item quantity="one">আরও %1$dটা চলছে</item>
+        <item quantity="other">আরও %1$dটা চলছে</item>
+    </plurals>
+    <string name="engine_reading_version">yt-dlp: ভার্সন পড়া হচ্ছে…</string>
+    <string name="engine_version_unknown">yt-dlp: ভার্সন এখনো জানা নেই। প্রথম ডাউনলোডের সময় এটা সেট আপ হয়।</string>
+    <string name="browser_remove_site_hint">নিজের যোগ করা সাইট সরাতে সেটা চেপে ধরে রাখুন।</string>
+    <string name="browser_page_gone">পেজটা কাজ করা বন্ধ করে দিয়েছিল, তাই বন্ধ করা হয়েছে। আপনার ডাউনলোডে কোনো সমস্যা হয়নি।</string>
+    <string name="browser_page_gone_reload">আবার লোড করুন</string>
+    <string name="settings_language">ভাষা</string>
+
+    <!-- Settings, at the very bottom: the maker's other app. -->
+    <string name="other_app_section">আমার অন্য অ্যাপ</string>
+    <string name="other_app_omniplay_detail">নামানো ভিডিও আর ফোনের গান বিজ্ঞাপন ছাড়া দেখুন ও শুনুন</string>
+    <string name="other_app_open_failed">পেজটা খোলা যায়নি। এই ফোনে কোনো ব্রাউজার পাওয়া যায়নি।</string>
+
+    <!-- Feedback and crash reports -->
+    <string name="feedback_section">মতামত</string>
+    <string name="feedback_give">মতামত দিন</string>
+    <string name="feedback_give_detail">কী ভালো লাগল, কোথায় সমস্যা, জানান</string>
+    <string name="feedback_report_problem">সমস্যা জানান</string>
+    <string name="feedback_rating_label">অ্যাপটাকে কত স্টার দেবেন?</string>
+    <string name="feedback_star">৫-এর মধ্যে %1$d স্টার</string>
+    <string name="feedback_message_hint">কী হয়েছে, বা কী চান?</string>
+    <string name="feedback_contact_hint">ফোন বা ইমেইল (ঐচ্ছিক, উত্তর চাইলে)</string>
+    <string name="feedback_error_label">যে ত্রুটি পাঠানো হবে</string>
+    <string name="feedback_privacy">সাথে যাবে: অ্যাপের ভার্সন, Android ভার্সন আর ফোনের মডেল। কোনো ভিডিওর লিংক যাবে না।</string>
+    <string name="usage_count_title">ব্যবহারের হিসাব পাঠান</string>
+    <string name="usage_count_detail">যেদিন অ্যাপ ব্যবহার করবেন, সেদিন একবার: এই ফোনে তৈরি একটা এলোমেলো নম্বর, অ্যাপের ভার্সন আর Android ভার্সন। এতে জানা যায় কতজন AHGrab ব্যবহার করছেন। আপনার নাম, লিংক বা ভিডিওর কিছুই যায় না।</string>
+    <string name="feedback_send">পাঠান</string>
+    <string name="feedback_sent">ধন্যবাদ! পাঠানো হয়েছে।</string>
+    <string name="feedback_failed">পাঠানো যায়নি। ইন্টারনেট দেখে আবার চেষ্টা করুন।</string>
+    <string name="crash_prompt_title">AHGrab হঠাৎ বন্ধ হয়ে গিয়েছিল</string>
+    <string name="crash_prompt_message">কী ভুল হয়েছিল তার বিবরণ পাঠাবেন? এতে কোনো ভিডিওর লিংক থাকবে না।</string>
+    <string name="crash_prompt_dont">পাঠাবেন না</string>
+
+    <!-- Where finished downloads are saved (Settings → Downloads). -->
+    <string name="settings_save_folder">কোথায় সেভ হবে</string>
+    <string name="settings_save_folder_default">ডিফল্ট: ভিডিও Movies/AHGrab-এ, MP3 Music/AHGrab-এ</string>
+    <string name="settings_save_folder_detail">ফোনের বা SD কার্ডের একটা ফোল্ডার বেছে নিন। ভিডিও আর MP3 দুটোই ডাউনলোড শেষ হলে সেখানে যাবে; ডাউনলোড চলার সময় ফাইল অ্যাপের ভেতরেই থাকে।</string>
+    <string name="settings_save_folder_unavailable">এই ফোল্ডারটা এখন ব্যবহার করা যাচ্ছে না: হয়তো SD কার্ড খোলা, ফোল্ডার মুছে ফেলা হয়েছে, বা অনুমতি চলে গেছে। ফিরে না আসা পর্যন্ত ডাউনলোড ডিফল্ট ফোল্ডারে সেভ হবে। না ফিরলে আবার একটা ফোল্ডার বেছে নিন।</string>
+    <string name="settings_save_folder_choose">ফোল্ডার বেছে নিন</string>
+    <string name="settings_save_folder_change">ফোল্ডার বদলান</string>
+    <string name="settings_save_folder_reset">ডিফল্টে ফিরুন</string>
+    <string name="settings_save_folder_no_picker">এই ফোনে ফোল্ডার বেছে নেওয়ার ব্যবস্থা নেই।</string>
+    <string name="settings_save_folder_not_kept">Android ওই ফোল্ডারে অনুমতি দেয়নি। অন্য একটা বেছে নিন।</string>
+    <string name="save_folder_phone">ফোনের স্টোরেজ</string>
+    <string name="save_folder_sd_card">SD কার্ড</string>
+    <!-- %1$s: the default folder the file went to, %2$s: the folder the user picked. -->
+    <string name="status_folder_fallback_permission">এর বদলে %1$s-এ সেভ হয়েছে: AHGrab এখন আর %2$s ব্যবহার করতে পারছে না। সেটিংস-এ গিয়ে ফোল্ডারটা আবার বেছে নিন।</string>
+    <string name="status_folder_fallback_missing">এর বদলে %1$s-এ সেভ হয়েছে: %2$s পাওয়া যায়নি। SD কার্ড লাগানো আছে তো?</string>
+    <string name="status_folder_fallback_write">এর বদলে %1$s-এ সেভ হয়েছে: %2$s-এ লেখা যায়নি। হয়তো জায়গা ভরে গেছে।</string>
+    <string name="file_no_access">এই ফাইলের ফোল্ডার আর খোলা যাচ্ছে না। সেটিংস-এ ফোল্ডারটা আবার বেছে নিন।</string>
+    <string name="status_folder_fallback_too_large">এর বদলে %1$s-এ সেভ হয়েছে: ফাইলটা ৪ GB-র বেশি, %2$s-এ একটা ফাইলে এত বড় রাখা যায় না (FAT32 ফরম্যাটের SD কার্ডে যায় না)।</string>
+    <!-- Why a picked folder could not be used; completes error_folder_needs_permission and error_folder_and_default. -->
+    <string name="folder_reason_permission">AHGrab এখন আর এটা ব্যবহার করতে পারছে না</string>
+    <string name="folder_reason_missing">ফোল্ডারটা পাওয়া যায়নি (SD কার্ড লাগানো আছে তো?)</string>
+    <string name="folder_reason_write">লেখা যায়নি (হয়তো জায়গা ভরে গেছে)</string>
+    <string name="folder_reason_too_large">ফাইলটা ৪ GB-র বেশি, SD কার্ডে একটা ফাইলে এত বড় রাখা যায় না</string>
+    <!-- %1$s: the folder the user picked, %2$s: one of the folder_reason_* texts. -->
+    <string name="error_folder_needs_permission">%1$s-এ সেভ করা যায়নি: %2$s। এর বদলে ডিফল্ট ফোল্ডারে সেভ করতে স্টোরেজের অনুমতি লাগবে: সেটিংস → অ্যাপস → AHGrab → অনুমতি থেকে অনুমতি দিয়ে \"আবার চেষ্টা\" চাপুন। অথবা AHGrab-এর সেটিংস-এ অন্য ফোল্ডার বেছে নিন।</string>
+    <string name="error_folder_and_default">%1$s-এ সেভ করা যায়নি (%2$s), গ্যালারিতেও না। ডাউনলোড করা ফাইল রাখা আছে: কিছু জায়গা খালি করে \"আবার চেষ্টা\" চাপুন।</string>
+    <string name="file_folder_away">এই ফাইলের ফোল্ডার পাওয়া যাচ্ছে না। SD কার্ড লাগানো আছে তো?</string>
+    <string name="remove_folder_away">ফাইলটা মোছা হয়নি। SD কার্ড আবার লাগিয়ে চেষ্টা করুন।</string>
+    <string name="tile_subtitle">কপি করা লিংক নামান</string>
+    <string name="settings_tile_add">দ্রুত সেটিংসে যোগ করুন</string>
+    <string name="settings_tile_add_detail">নোটিফিকেশন বারে একটা AHGrab বোতাম। ভিডিওর লিংক কপি করে বোতামটা চাপুন, তারপর কোয়ালিটি বেছে নিন।</string>
+    <string name="tile_already_added">AHGrab আগেই দ্রুত সেটিংসে আছে</string>
+    <string name="tile_add_manually">এখান থেকে যোগ করা গেল না। নোটিফিকেশন বারের দ্রুত সেটিংস এডিট করে AHGrab টেনে আনুন।</string>
+    <string name="size_kb">%1$s কেবি</string>
+    <string name="size_mb">%1$s এমবি</string>
+    <string name="size_gb">%1$s জিবি</string>
+    <string name="size_approx_spoken">প্রায় %1$s</string>
+    <string name="storage_free">ফোনে খালি আছে: %1$s</string>
+    <string name="size_low_space">জায়গা যথেষ্ট নয়</string>
+    <string name="low_space_title">ফোনে জায়গা কম</string>
+    <string name="low_space_message">এটা সেভ করার সময় কিছুক্ষণের জন্য প্রায় %1$s খালি জায়গা লাগবে: ডাউনলোডের ফাইল, আর তৈরি ফাইলটা জায়গামতো রাখার সময় তার একটা কপি। ফোনে খালি আছে %2$s, তাই ডাউনলোড মাঝপথে ব্যর্থ হতে পারে। আগে কিছু জায়গা খালি করে নিন, অথবা তবুও ডাউনলোড চাপুন।</string>
+    <string name="low_space_download_anyway">তবুও ডাউনলোড</string>
+
+    <!-- Browse: address bar, page controls, errors, link menu -->
+    <string name="browser_back">পেছনে</string>
+    <string name="browser_forward">সামনে</string>
+    <string name="browser_reload">আবার লোড করুন</string>
+    <string name="browser_stop">লোড থামান</string>
+    <string name="browser_clear_address">মুছুন</string>
+    <string name="browser_error_unreachable_title">সাইটটায় পৌঁছানো গেল না</string>
+    <string name="browser_error_unreachable_message">ফোনে ইন্টারনেট সংযোগ আছে কিনা দেখে নিন।</string>
+    <string name="browser_error_other_title">পাতাটা খুলল না</string>
+    <string name="browser_error_other_message">সাইটটা হয়তো এখন বন্ধ, অথবা ঠিকানাটা ভুল।</string>
+    <string name="browser_error_insecure_title">সাইটটা নিরাপদ নয়</string>
+    <string name="browser_error_insecure_message">এর নিরাপত্তা সার্টিফিকেট ঠিক নেই, তাই AHGrab পাতাটা খোলেনি।</string>
+    <string name="browser_retry">আবার চেষ্টা করুন</string>
+    <string name="browser_file_downloading">%1$s নামছে। Downloads ফোল্ডারে পাবেন।</string>
+    <string name="browser_file_cannot">এই ফাইল এখান থেকে নামানো যাচ্ছে না।</string>
+    <string name="browser_file_needs_storage">AHGrab-কে ফাইল রাখার অনুমতি দিন, তারপর আবার চেষ্টা করুন।</string>
+    <string name="browser_file_risky_title">এই ফাইল নামাবেন?</string>
+    <string name="browser_file_risky_message">%1$s ফোনে কিছু বসাতে বা চালাতে পারে। এই সাইটকে বিশ্বাস করলে তবেই নামান।</string>
+    <string name="browser_file_risky_confirm">নামান</string>
+    <string name="browser_link_download">এই লিংক ডাউনলোড করুন</string>
+    <string name="browser_link_copy">লিংক কপি করুন</string>
+    <string name="browser_link_copied">লিংক কপি হয়েছে</string>
+    <string name="browser_download_hint">ভিডিও চালালে ডাউনলোড করা যাবে</string>
+
+    <!-- Browse: suggestions, menu, history -->
+    <string name="browser_menu">আরও</string>
+    <string name="browser_bookmark_add">সেভ করা পাতায় রাখুন</string>
+    <string name="browser_bookmark_remove">সেভ করা পাতা থেকে সরান</string>
+    <string name="browser_history">ইতিহাস</string>
+    <string name="browser_saved_pages">সেভ করা পাতা</string>
+    <string name="browser_saved_added">পাতাটা সেভ হলো</string>
+    <string name="browser_saved_removed">সেভ করা পাতা থেকে সরানো হলো</string>
+    <string name="browser_saved_undo">ফিরিয়ে আনুন</string>
+    <string name="browser_see_all">সব দেখুন</string>
+    <string name="browser_saved_empty">এখনো কোনো পাতা সেভ করা হয়নি। কোনো পাতায় ⋮ মেনু খুলে \"সেভ করা পাতায় রাখুন\" চাপুন।</string>
+    <string name="browser_share_page">পাতা শেয়ার করুন</string>
+    <string name="browser_find_in_page">পাতায় খুঁজুন</string>
+    <string name="browser_find_previous">আগেরটা</string>
+    <string name="browser_find_next">পরেরটা</string>
+    <string name="browser_find_close">খোঁজা বন্ধ করুন</string>
+    <string name="browser_desktop_site">ডেস্কটপ সাইট</string>
+    <string name="browser_open_elsewhere">অন্য ব্রাউজারে খুলুন</string>
+    <string name="browser_no_other_browser">এই ফোনে আর কোনো ব্রাউজার নেই</string>
+    <string name="browser_recent">সম্প্রতি দেখা</string>
+    <string name="browser_all_history">সব ইতিহাস</string>
+    <string name="browser_history_search">ইতিহাসে খুঁজুন</string>
+    <string name="browser_history_empty">এখানে এখনো কিছু নেই</string>
+    <string name="browser_copied_link">কপি করা লিংক</string>
+    <string name="browser_fill_suggestion">“%1$s” ঠিকানার ঘরে বসান</string>
+    <string name="browser_video_prompt">এই ভিডিও ডাউনলোড করবেন?</string>
+    <string name="browser_close_prompt">বন্ধ করুন</string>
+    <string name="settings_search_suggestions">খোঁজার প্রস্তাব</string>
+    <string name="settings_search_suggestions_detail">ব্রাউজে লেখার সময় Google খোঁজার প্রস্তাব দেয়। বন্ধ থাকলে শুধু এই ফোনে আগে খোঁজা লেখা আর দেখা পাতা দেখায়, কিছুই বাইরে যায় না।</string>
+    <string name="browser_voice_search">কথা বলে খুঁজুন</string>
+    <string name="browser_voice_prompt">কী খুঁজবেন, বলুন</string>
+    <string name="browser_forget_search">“%1$s” খোঁজাটা মুছে ফেলুন</string>
+    <string name="browser_tabs">ট্যাব</string>
+    <string name="browser_new_tab">নতুন ট্যাব</string>
+    <string name="browser_new_private_tab">নতুন ছদ্মবেশী ট্যাব</string>
+    <string name="browser_private_tab">ছদ্মবেশী ট্যাব</string>
+    <string name="browser_private_note">এখানে খোলা পাতা ইতিহাস বা খোঁজার তালিকায় থাকবে না। শেষ ছদ্মবেশী ট্যাব বন্ধ করলেই এই ট্যাবের cookie আর সাইন-ইন মুছে যাবে।</string>
+    <string name="browser_close_tab">ট্যাব বন্ধ করুন</string>
+    <string name="browser_popup_close">এই জানালা বন্ধ করুন</string>
+    <string name="browser_open_in_new_tab">নতুন ট্যাবে খুলুন</string>
+    <string name="browser_opened_in_new_tab">নতুন ট্যাবে খোলা হয়েছে</string>
+    <string name="browser_too_many_tabs">আগে একটা ট্যাব বন্ধ করুন, এর বেশি ট্যাব খোলা যায় না</string>
+    <string name="browser_most_visited">সবচেয়ে বেশি দেখা</string>
+    <string name="browser_text_size">লেখার আকার</string>
+    <string name="browser_text_small">ছোট</string>
+    <string name="browser_text_normal">স্বাভাবিক</string>
+    <string name="browser_text_large">বড়</string>
+    <string name="browser_translate">বাংলায় অনুবাদ করুন</string>
+    <string name="browser_add_to_home">Home স্ক্রিনে যোগ করুন</string>
+    <string name="browser_add_to_home_unsupported">এই ফোনের Home স্ক্রিনে শর্টকাট যোগ করা যায় না</string>
+    <plurals name="browser_tabs_open">
+        <item quantity="one">%1$dটা ট্যাব খোলা</item>
+        <item quantity="other">%1$dটা ট্যাব খোলা</item>
+    </plurals>
+</resources>

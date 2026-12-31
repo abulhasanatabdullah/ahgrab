@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      The dark window, so a dark phone (or, on Android 12+, the app set to Dark) never
+      flashes white while the app starts.
+    -->
+    <style name="Theme.SnapGrab" parent="Theme.SnapGrab.Night" />
+</resources>
